@@ -1,0 +1,34 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+		{
+			"type": "cppbuild",
+			"label": "C/C++: g++.exe build active file",
+			"command": "C:\\MinGW\\bin\\g++.exe",
+			"args": [
+				"-fdiagnostics-color=always",
+				"-g",
+				"Main.cpp",
+				"cityAnalysis.cpp",
+				"data.cpp",
+				"InsightsandRecommendation.cpp",
+				"performanceAnalysis.cpp",
+				"searchExperiment.cpp",
+				"sortExperiment.cpp",
+				"-o",
+				"Main.exe"
+			],
+			"options": {
+				"cwd": "${fileDirname}"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "compiler: C:\\MinGW\\bin\\g++.exe"
+		}
+	]
+}
